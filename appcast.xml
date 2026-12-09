@@ -3,22 +3,21 @@
     <channel>
         <title>GoEvo</title>
         <item>
-            <title>1.19.0</title>
-            <pubDate>Tue, 08 Dec 2026 12:06:28 +0800</pubDate>
-            <sparkle:version>1780</sparkle:version>
-            <sparkle:shortVersionString>1.19.0</sparkle:shortVersionString>
+            <title>1.20.0</title>
+            <pubDate>Wed, 09 Dec 2026 13:13:15 +0800</pubDate>
+            <sparkle:version>1783</sparkle:version>
+            <sparkle:shortVersionString>1.20.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>GoEVO 1.19.0 · 提示词整块配置，项目近况区分计划与实绩</h3>
+            <description><![CDATA[<h3>GoEvo 1.20.0 · 在对话中跟进任务和验收</h3>
 <ul>
-<li>在「设置 → 提示词管理 → L3 回应风格」里，可以给简、中、详三档分别配置 AI 灵魂、身份记忆、工作方式、协作风格和总记忆。每块可选常驻、按需或忽略。</li>
-<li>AI 灵魂默认在简档忽略、中档按需、详档常驻。用户明确指令、权限和验收要求在三档中始终保留，历史资料按当前问题检索。</li>
-<li>询问项目近况时，回答区分已确认进展、上线计划和验收计划。仅有排期的事项标注「实际状态待确认」，同一里程碑有不同计划日期时并列显示。</li>
-<li>主对话按需加载更多工具和技能说明，重复的相同日志查询可复用结果。冷启动时发送的首条消息会在执行引擎就绪后自动发出。</li>
+<li>任务计划、命令输出、重试和交付现在显示在同一条对话时间线上。当前命令默认展开，可以放大查看。上翻历史时保留阅读位置，点击「回到最新消息」即可恢复跟随。</li>
+<li>任务标题可直接打开步骤和本轮验收。长计划可以固定在右侧，遇到阻塞时可定位到原回执。任务与对话模式都可从右上角打开「上下文」，查看记忆和工具。</li>
+<li>同一步骤需要命令结果和人工观察时，可复用本轮原命令回执，并把对应的用户确认保存为验收证据。证据齐全后主任务自动交付，每项都可回看原文。</li>
 </ul>
 <p>适用于 macOS 14 及以上版本的 Apple Silicon Mac。</p>
 ]]></description>
-            <enclosure url="https://github.com/raychen1986-spec/GoEVO/releases/download/v1.19.0/GoEvo-v1.19.0.zip" length="145588078" type="application/octet-stream" sparkle:edSignature="T2RzMoI6Hy65J1NKfVpAWKVbn94lmcK9jcUkN3L8aZMtqgg4niCRuUyMW/6hRkxXf0R0lc2qr44Uc+xfvhaKAQ=="/>
+            <enclosure url="https://github.com/raychen1986-spec/GoEVO/releases/download/v1.20.0/GoEvo-v1.20.0.zip" length="146729948" type="application/octet-stream" sparkle:edSignature="2iR+EOwsrM7cajgkNuXKVdYzsZmudbePxXa6vfUiMfvIl0dYBYP1rxr+RMaUyaqkTBZraXpbHFsbG8ruzpn7AA=="/>
         </item>
     </channel>
 </rss>
