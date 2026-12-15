@@ -3,24 +3,22 @@
     <channel>
         <title>GoEvo</title>
         <item>
-            <title>2.0.0</title>
-            <pubDate>Tue, 15 Dec 2026 09:34:49 +0800</pubDate>
-            <sparkle:version>1792</sparkle:version>
-            <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+            <title>2.1.0</title>
+            <pubDate>Tue, 15 Dec 2026 14:06:17 +0800</pubDate>
+            <sparkle:version>1795</sparkle:version>
+            <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>GoEvo 2.0.0 · 每日工作、手机接续与模型回复</h3>
-<p><strong>升级前请备份需要保留的旧 Codex 任务。</strong>本版下架内置 Codex 工作台及其手机共享入口。升级后首次启动会删除仅属于旧工作台的任务和历史记录。普通对话、原生编程和混合任务保留。</p>
+            <description><![CDATA[<h3>GoEvo 2.1.0 · 在手机上接续 Mac 对话和任务</h3>
 <ul>
-<li>每日工作支持切换到未来日期，自动读取已授权日历的日程，也可手动刷新。左右标题栏已对齐，分栏拖动更顺畅。</li>
-<li>手机可接续 Mac 会话，按计划版本确认任务。修复流式回复结尾缺字或重复显示的问题。</li>
-<li>修复飞书多维表格写入后的核验问题。继续任务时会复核已有回执，避免重复写入。</li>
-<li>普通对话可使用关闭工具调用的模型。需要工具的请求会选择支持工具的模型。Qwen 的推理内容与正文分开展示。</li>
-<li>检测到持续重复生成时自动停止。截断或只有推理、没有正文和工具调用的回复不会被当作已完成的答复。</li>
+<li>配对的手机可为当前对话或任务选择模型和回复详略。只调整详略时保留任务原有模型，选择「自动」可恢复自动路由。Mac 默认设置和其他会话不变。</li>
+<li>从手机发起对话时，可查看当前模型、等待时长和切换原因。重新连接后，回到原会话即可回看最近的模型调用步骤和回复。</li>
+<li>可从手机归档自己有权查看的空闲 Mac 编程会话。运行中的会话会保留。</li>
 </ul>
-<p>适用于搭载 Apple Silicon 的 Mac，需 macOS 14 或更高版本。</p>
+<p>本次更新面向 Mac，请搭配支持上述功能的新版随身端使用。适用于搭载 Apple Silicon 的 Mac，需 macOS 14 或更高版本。</p>
+<p><strong>如果你仍在使用 1.x 版本，升级前请备份需要保留的旧 Codex 任务。</strong>内置 Codex 工作台已于 2.0.0 下架，首次启动会清理仅属于旧工作台的任务和历史记录。普通对话、原生编程和混合任务保留。</p>
 ]]></description>
-            <enclosure url="https://github.com/raychen1986-spec/GoEVO/releases/download/v2.0.0/GoEvo-v2.0.0.zip" length="145844690" type="application/octet-stream" sparkle:edSignature="nUeh2ROy1hzCUtASeATwfuBrIucWByaBmfjh9jCGXO0F4yw3d9LCtQluAb67iRY5EJIjDo5P7mcmg1KBA8gCCQ=="/>
+            <enclosure url="https://github.com/raychen1986-spec/GoEVO/releases/download/v2.1.0/GoEvo-v2.1.0.zip" length="145927544" type="application/octet-stream" sparkle:edSignature="v86UhiKBk88UJpiuWUj/J5pK/rz8OHNY1L+opZLcKZ+SPEUf6SkEI0x55BlQ9All/BE+b3w2hFfd10w15ET7Cw=="/>
         </item>
     </channel>
 </rss>
