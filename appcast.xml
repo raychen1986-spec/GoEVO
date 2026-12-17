@@ -3,22 +3,24 @@
     <channel>
         <title>GoEvo</title>
         <item>
-            <title>2.1.0</title>
-            <pubDate>Tue, 15 Dec 2026 14:06:17 +0800</pubDate>
-            <sparkle:version>1795</sparkle:version>
-            <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
+            <title>2.2.0</title>
+            <pubDate>Thu, 17 Dec 2026 14:45:04 +0800</pubDate>
+            <sparkle:version>1801</sparkle:version>
+            <sparkle:shortVersionString>2.2.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>GoEvo 2.1.0 · 在手机上接续 Mac 对话和任务</h3>
+            <description><![CDATA[<h3>GoEvo 2.2.0 · 对话生图与手机接续</h3>
 <ul>
-<li>配对的手机可为当前对话或任务选择模型和回复详略。只调整详略时保留任务原有模型，选择「自动」可恢复自动路由。Mac 默认设置和其他会话不变。</li>
-<li>从手机发起对话时，可查看当前模型、等待时长和切换原因。重新连接后，回到原会话即可回看最近的模型调用步骤和回复。</li>
-<li>可从手机归档自己有权查看的空闲 Mac 编程会话。运行中的会话会保留。</li>
+<li>生图可复用已有的 CLI-Proxy 连接，默认模型和调用顺序可单独设置。对话生成的图片可在 Mac 和手机上查看、保存。追问「图片发我看看」时优先返回原图，避免重复生成。</li>
+<li>可在手机原会话里回答调研和澄清问题。重新连接后会核对 Mac 保存的最终回复，减少临时文字残留和重复消息。报告有缺项时会标明「部分完成」。</li>
+<li>简、中、详三档统一使用分层提示词，可分别编辑正文、配置资料和习得规则。保留已有自定义内容，长期权限偏好并入「用户明确指令」，工具审批独立生效。</li>
+<li>长引用支持查看全文。飞书文档创建后重点核对正文和段落，减少排版差异引起的误报。</li>
+<li>自动诊断和主动诊断会结合当前请求的日志分析失败原因。改进日程查询，修复每日记忆误写，并减少重复调用工具的情况。</li>
 </ul>
-<p>本次更新面向 Mac，请搭配支持上述功能的新版随身端使用。适用于搭载 Apple Silicon 的 Mac，需 macOS 14 或更高版本。</p>
+<p>本次更新适用于搭载 Apple Silicon 的 Mac，需 macOS 14 或更高版本。使用随身端时，建议将 iOS 客户端升级至 build 90 或更高版本，以解决 build 89 打开部分长报告时卡住的问题。</p>
 <p><strong>如果你仍在使用 1.x 版本，升级前请备份需要保留的旧 Codex 任务。</strong>内置 Codex 工作台已于 2.0.0 下架，首次启动会清理仅属于旧工作台的任务和历史记录。普通对话、原生编程和混合任务保留。</p>
 ]]></description>
-            <enclosure url="https://github.com/raychen1986-spec/GoEVO/releases/download/v2.1.0/GoEvo-v2.1.0.zip" length="145927544" type="application/octet-stream" sparkle:edSignature="v86UhiKBk88UJpiuWUj/J5pK/rz8OHNY1L+opZLcKZ+SPEUf6SkEI0x55BlQ9All/BE+b3w2hFfd10w15ET7Cw=="/>
+            <enclosure url="https://github.com/raychen1986-spec/GoEVO/releases/download/v2.2.0/GoEvo-v2.2.0.zip" length="146466124" type="application/octet-stream" sparkle:edSignature="JF8We+ssMQ5z2yctCKpHg6VWICqx7QBk82Jo0TsfkJ05FlO/T6rJx8Urrm3GvhLGUX3cDRYFiorUNqWmeVrMBw=="/>
         </item>
     </channel>
 </rss>
