@@ -3,23 +3,23 @@
     <channel>
         <title>GoEvo</title>
         <item>
-            <title>2.4.0</title>
-            <pubDate>Mon, 21 Dec 2026 12:03:33 +0800</pubDate>
-            <sparkle:version>1807</sparkle:version>
-            <sparkle:shortVersionString>2.4.0</sparkle:shortVersionString>
+            <title>2.5.0</title>
+            <pubDate>Tue, 22 Dec 2026 10:29:25 +0800</pubDate>
+            <sparkle:version>1810</sparkle:version>
+            <sparkle:shortVersionString>2.5.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>GoEvo 2.4.0 · 在 Mac 上一键连接飞书</h3>
+            <description><![CDATA[<h3>GoEvo 2.5.0 · 手机审批更清楚，任务同步更快</h3>
 <ul>
-<li>在「设置 → 能力与连接 → 飞书」点击「一键安装并启用飞书」。GoEvo 会查找已有安装，缺少时自动下载并校验官方 CLI，无需打开终端或安装 Node.js。</li>
-<li>首次使用时，按飞书官方页面的提示确认授权。GoEvo 会验证所选的日历和任务读取范围，默认不开启写入。</li>
-<li>已连接的 GoEvo 独立版会自动升级到随应用验证的版本。全局安装会先显示路径和版本，确认后才更新。受包管理器保护或不可写的安装仍由原管理器维护。</li>
-<li>升级会核对原账号、授权范围和已启用的工具，保留工具选择。切换后验证失败会自动回滚。下载失败、登录过期或缺少权限时，可在连接页查看相应的处理建议。</li>
+<li>在手机上审批前，可以核对 Mac 准备执行的操作、关键参数和影响范围。信息不完整时，手机会提示你回到 Mac 核对。</li>
+<li>审批结果只对本次请求生效。已取消、超时或结束的任务不会因迟到的同意而重新执行，部分完成的任务也会保留原有状态。</li>
+<li>首次打开任务列表时，Mac 会压缩传输内容，减少往返次数。再次打开时，手机可复用已核对的任务正文，缓存不匹配时自动重新获取完整内容。</li>
+<li>Mac 重启或网络恢复后，手机会重新核对任务和待审批状态，避免旧消息覆盖最新进度。建议同时更新手机端至 TestFlight 1.0（93）或更高版本。</li>
 </ul>
 <p>适用于搭载 Apple Silicon 的 Mac，需 macOS 14 或更高版本。</p>
 <p><strong>如果你仍在使用 1.x 版本，升级前请备份需要保留的旧 Codex 任务。</strong>内置 Codex 工作台已于 2.0.0 下架，首次启动会清理仅属于旧工作台的任务和历史记录。普通对话、原生编程和混合任务保留。</p>
 ]]></description>
-            <enclosure url="https://github.com/raychen1986-spec/GoEVO/releases/download/v2.4.0/GoEvo-v2.4.0.zip" length="146931406" type="application/octet-stream" sparkle:edSignature="2/9TDyygbUdQUm4Q07qfAdVC3k1NVMJxCt5Llavgr/CHjLdIPwLRhfFfGBw3qVLIgSsvBYBaqYYhIEYB3JeSCg=="/>
+            <enclosure url="https://github.com/raychen1986-spec/GoEVO/releases/download/v2.5.0/GoEvo-v2.5.0.zip" length="147005445" type="application/octet-stream" sparkle:edSignature="rJwZVJkAio+oLBlGMA30pmEeh4jxHpBwkErZf7M/Xecb9G2cpfW1cBx/0Ay+4Le+gCdaQRj2DeOGnhz0JJAuBw=="/>
         </item>
     </channel>
 </rss>
