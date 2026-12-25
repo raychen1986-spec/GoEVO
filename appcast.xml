@@ -3,24 +3,23 @@
     <channel>
         <title>GoEvo</title>
         <item>
-            <title>2.6.0</title>
-            <pubDate>Thu, 24 Dec 2026 16:56:15 +0800</pubDate>
-            <sparkle:version>1818</sparkle:version>
-            <sparkle:shortVersionString>2.6.0</sparkle:shortVersionString>
+            <title>2.7.0</title>
+            <pubDate>Fri, 25 Dec 2026 21:20:27 +0800</pubDate>
+            <sparkle:version>1820</sparkle:version>
+            <sparkle:shortVersionString>2.7.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>GoEvo 2.6.0 · 对话制图、记忆检索和聊天阅读体验更新</h3>
+            <description><![CDATA[<h3>GoEvo 2.7.0 · 对话图片预览与原图下载</h3>
 <ul>
-<li>对话里说“把它做成图”时，GoEvo 会结合当前讨论和引用材料选择制图方式，核对图中的关键事实。只想再看一次原图时，会直接发回已有图片，避免重复生成。</li>
-<li>对话中已有可离线显示的静态 HTML 图表时，可以在 Mac 上直接导出高清 PNG，保留原有数据和排版，不消耗生图额度。</li>
-<li>长对话中查找记忆时，会结合相邻内容核对来源。知识库推荐会跳过受会话或项目限制的记忆，继续处理后续内容。</li>
-<li>长回复输出结束或收起技术细节后，聊天窗口会自动收回多余空白。上翻查看历史消息时，会保留阅读位置。</li>
-<li>“每日工作”会合并重复的刷新请求，避免旧请求延迟返回后覆盖最新结果。</li>
+<li>对话图片会先传预览，点开后再下载原图。打开历史会话时，手机可核对并复用已上传的照片，减少重复下载。</li>
+<li>多张图片一起传输时，手机可查看排队和接收进度。连接恢复后会重新请求缺失的图片，晚到的图片也会自动显示。</li>
+<li>Mac 找不到附件或读取失败时，手机会显示具体原因并提供重试入口。以上图片功能需配合新版 GoEvo 随身端使用。</li>
+<li>同一次工具故障产生的多条告警会合并显示，恢复状态会根据后续执行结果核实。</li>
 </ul>
 <p>适用于搭载 Apple Silicon 的 Mac，需 macOS 14 或更高版本。</p>
 <p><strong>如果你仍在使用 1.x 版本，升级前请备份需要保留的旧 Codex 任务。</strong>内置 Codex 工作台已于 2.0.0 下架，首次启动会清理仅属于旧工作台的任务和历史记录。普通对话、原生编程和混合任务保留。</p>
 ]]></description>
-            <enclosure url="https://github.com/raychen1986-spec/GoEVO/releases/download/v2.6.0/GoEvo-v2.6.0.zip" length="148260960" type="application/octet-stream" sparkle:edSignature="ZgCvD6wLZswbN0dT5KCtRZ3oexK4LUrnJNK/SoI70/ejvJNBh2PumQ29PjzaMNcHfAA9NMwN7wE6y1LIgfztBw=="/>
+            <enclosure url="https://github.com/raychen1986-spec/GoEVO/releases/download/v2.7.0/GoEvo-v2.7.0.zip" length="148413204" type="application/octet-stream" sparkle:edSignature="682knqc3yjYXAQiWe2uLZcjMkPxHdiYHIqigUZhZYr+HKxDlcrMTcvkh3UronvXV/1rGQ4ruXL7SGRyd4WqDCQ=="/>
         </item>
     </channel>
 </rss>
