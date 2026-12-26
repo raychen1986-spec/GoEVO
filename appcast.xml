@@ -3,23 +3,22 @@
     <channel>
         <title>GoEvo</title>
         <item>
-            <title>2.7.0</title>
-            <pubDate>Fri, 25 Dec 2026 21:20:27 +0800</pubDate>
-            <sparkle:version>1820</sparkle:version>
-            <sparkle:shortVersionString>2.7.0</sparkle:shortVersionString>
+            <title>2.8.0</title>
+            <pubDate>Sat, 26 Dec 2026 19:13:49 +0800</pubDate>
+            <sparkle:version>1821</sparkle:version>
+            <sparkle:shortVersionString>2.8.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>GoEvo 2.7.0 · 对话图片预览与原图下载</h3>
+            <description><![CDATA[<h3>GoEvo 2.8.0 · 图片传输诊断</h3>
 <ul>
-<li>对话图片会先传预览，点开后再下载原图。打开历史会话时，手机可核对并复用已上传的照片，减少重复下载。</li>
-<li>多张图片一起传输时，手机可查看排队和接收进度。连接恢复后会重新请求缺失的图片，晚到的图片也会自动显示。</li>
-<li>Mac 找不到附件或读取失败时，手机会显示具体原因并提供重试入口。以上图片功能需配合新版 GoEvo 随身端使用。</li>
-<li>同一次工具故障产生的多条告警会合并显示，恢复状态会根据后续执行结果核实。</li>
+<li>打开「日志中心 → 三端联调」，勾选「传输」，可以按传输 ID 查看 Mac、中转站和手机三端的相关记录。</li>
+<li>查看图片请求、排队、发送、接收和完成情况，帮助区分原图传输慢、长时间没有进展和接收失败。</li>
+<li>请配合新版随身端使用，在参与传输的 Mac 和手机上分别开启诊断模式。新增记录只包含传输元数据，不记录图片内容。</li>
 </ul>
 <p>适用于搭载 Apple Silicon 的 Mac，需 macOS 14 或更高版本。</p>
 <p><strong>如果你仍在使用 1.x 版本，升级前请备份需要保留的旧 Codex 任务。</strong>内置 Codex 工作台已于 2.0.0 下架，首次启动会清理仅属于旧工作台的任务和历史记录。普通对话、原生编程和混合任务保留。</p>
 ]]></description>
-            <enclosure url="https://github.com/raychen1986-spec/GoEVO/releases/download/v2.7.0/GoEvo-v2.7.0.zip" length="148413204" type="application/octet-stream" sparkle:edSignature="682knqc3yjYXAQiWe2uLZcjMkPxHdiYHIqigUZhZYr+HKxDlcrMTcvkh3UronvXV/1rGQ4ruXL7SGRyd4WqDCQ=="/>
+            <enclosure url="https://github.com/raychen1986-spec/GoEVO/releases/download/v2.8.0/GoEvo-v2.8.0.zip" length="148510546" type="application/octet-stream" sparkle:edSignature="bsLSps88VQTD50cXjdqa1zoaGcZ4iec1Wpikgc7Dl6YjUi4eBfFOfUQjs2ahct9nPT7NmRQwfYmmHhRjiIgYBQ=="/>
         </item>
     </channel>
 </rss>
