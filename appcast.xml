@@ -3,22 +3,22 @@
     <channel>
         <title>GoEvo</title>
         <item>
-            <title>2.8.0</title>
-            <pubDate>Sat, 26 Dec 2026 19:13:49 +0800</pubDate>
-            <sparkle:version>1821</sparkle:version>
-            <sparkle:shortVersionString>2.8.0</sparkle:shortVersionString>
+            <title>2.8.1</title>
+            <pubDate>Sat, 26 Dec 2026 22:46:21 +0800</pubDate>
+            <sparkle:version>1822</sparkle:version>
+            <sparkle:shortVersionString>2.8.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>GoEvo 2.8.0 · 图片传输诊断</h3>
+            <description><![CDATA[<h3>GoEvo 2.8.1 · 原图传输与回复同步</h3>
 <ul>
-<li>打开「日志中心 → 三端联调」，勾选「传输」，可以按传输 ID 查看 Mac、中转站和手机三端的相关记录。</li>
-<li>查看图片请求、排队、发送、接收和完成情况，帮助区分原图传输慢、长时间没有进展和接收失败。</li>
-<li>请配合新版随身端使用，在参与传输的 Mac 和手机上分别开启诊断模式。新增记录只包含传输元数据，不记录图片内容。</li>
+<li>优化原图分块传输，减少网络较慢时图片传输影响连接和消息同步的情况。</li>
+<li>修复「三端联调」对默认中转站地址的识别。无法读取中转站日志时，仍可查看本机传输记录。</li>
+<li>改进图文回复完成状态的同步，减少手机已收到图片却仍显示「正在生成回复」的情况。</li>
 </ul>
 <p>适用于搭载 Apple Silicon 的 Mac，需 macOS 14 或更高版本。</p>
 <p><strong>如果你仍在使用 1.x 版本，升级前请备份需要保留的旧 Codex 任务。</strong>内置 Codex 工作台已于 2.0.0 下架，首次启动会清理仅属于旧工作台的任务和历史记录。普通对话、原生编程和混合任务保留。</p>
 ]]></description>
-            <enclosure url="https://github.com/raychen1986-spec/GoEVO/releases/download/v2.8.0/GoEvo-v2.8.0.zip" length="148510546" type="application/octet-stream" sparkle:edSignature="bsLSps88VQTD50cXjdqa1zoaGcZ4iec1Wpikgc7Dl6YjUi4eBfFOfUQjs2ahct9nPT7NmRQwfYmmHhRjiIgYBQ=="/>
+            <enclosure url="https://github.com/raychen1986-spec/GoEVO/releases/download/v2.8.1/GoEvo-v2.8.1.zip" length="148554142" type="application/octet-stream" sparkle:edSignature="/BSvlZUCtKa4obSfrWEv7O38t2vVjwl9QYbwTPK4rU5i1K8zBDKPCPVUViZ5+5JviRnt157V3ETaPjiNwK06DA=="/>
         </item>
     </channel>
 </rss>
