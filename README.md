@@ -4,15 +4,22 @@
 
 ## 下载
 
-**[下载 GoEVO 1.18.6（Apple Silicon）](https://github.com/raychen1986-spec/GoEVO/releases/download/v1.18.6/GoEvo-v1.18.6.zip)**
+**[下载 GoEVO 2.10.0（Apple Silicon）](https://github.com/raychen1986-spec/GoEVO/releases/download/v2.10.0/GoEvo-v2.10.0.zip)**
 
 需要 macOS 14 或以上。下载后解压并打开 GoEvo.app。已安装用户可在应用的「软件更新」中检查更新。
 
-[查看版本说明](https://github.com/raychen1986-spec/GoEVO/releases/tag/v1.18.6) · [历史版本](https://github.com/raychen1986-spec/GoEVO/releases)
+[查看最新版本说明](https://github.com/raychen1986-spec/GoEVO/releases/latest) · [历史版本](https://github.com/raychen1986-spec/GoEVO/releases)
 
-## 1.18.6 更新
+**如果你仍在使用 1.x 版本，升级前请备份需要保留的旧 Codex 任务。**内置 Codex 工作台已于 2.0.0 下架，首次启动会清理仅属于旧工作台的任务和历史记录。普通对话、原生编程和混合任务保留。
 
-- 已交付的任务收到「继续」时，显示交付结论、原核验时间和成果入口。
-- 原验收回执可在任务工作台的「验证与证据」查看。
+## 2.10.0 更新
+
+- 创作台大师模式支持直接放映、导出设计稿。你可以先局部修改、整页重绘或另存版本，定稿后再生成可编辑的 PPTX。聊天制作默认使用专业模式。
+- 设计稿审核会对照原始材料检查业务关系、数据来源、图表比例和文字遮挡。自动纠错后会再次复核，仍有疑问的地方会提示你核对。重绘可能产生额外生图费用。
+- 改稿时可点选多处、并行修改多页，查看进度、对比原稿和改稿，再决定采用或保留原稿。Mac 和手机都能查看高清预览。
+- 简化创作库的查找和整理，改进参考图编辑、多图交付、任务材料读取及知识库推荐。
+- 用量明细区分最近一次请求和会话累计，方便核对模型调用耗时、次数和 Token 用量。
+
+建议同步更新 iOS 随身端，以使用新版用量明细。
 
 App 打开时持续执行目标，睡眠唤醒或重新打开后先核对上次结果再接续。
