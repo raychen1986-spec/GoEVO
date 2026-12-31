@@ -3,25 +3,25 @@
     <channel>
         <title>GoEvo</title>
         <item>
-            <title>2.10.0</title>
-            <pubDate>Thu, 31 Dec 2026 10:18:02 +0800</pubDate>
-            <sparkle:version>1831</sparkle:version>
-            <sparkle:shortVersionString>2.10.0</sparkle:shortVersionString>
+            <title>2.11.0</title>
+            <pubDate>Thu, 31 Dec 2026 16:34:13 +0800</pubDate>
+            <sparkle:version>1833</sparkle:version>
+            <sparkle:shortVersionString>2.11.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>GoEvo 2.10.0 · PPT 先看设计稿，再按需生成可编辑文件</h3>
+            <description><![CDATA[<h3>GoEvo 2.11.0 · 在聊天中制作和审阅整套 PPT</h3>
 <ul>
-<li>创作台大师模式支持直接放映、导出设计稿。你可以先局部修改、整页重绘或另存版本，定稿后再生成可编辑的 PPTX。聊天制作默认使用专业模式。</li>
-<li>设计稿审核会对照原始材料检查业务关系、数据来源、图表比例和文字遮挡。自动纠错后会再次复核，仍有疑问的地方会提示你核对。重绘可能产生额外生图费用。</li>
-<li>改稿时可点选多处、并行修改多页，查看进度、对比原稿和改稿，再决定采用或保留原稿。Mac 和手机都能查看高清预览。</li>
-<li>简化创作库的查找和整理，改进参考图编辑、多图交付、任务材料读取及知识库推荐。</li>
-<li>用量明细区分最近一次请求和会话累计，方便核对模型调用耗时、次数和 Token 用量。</li>
+<li>在聊天中指定大师模式，明确授权自动确认各阶段并同意额外生图费用后，GoEvo 可以直接交付可编辑的 PPTX。默认仍使用专业模式。</li>
+<li>手动审稿时，大纲和生图费用合并确认。设计稿生成后可一次浏览整册，按需修改个别页面，确认后无需再逐页通过成稿。</li>
+<li>改进业务关系、数据来源和数值单位的核对，减少误报。自动纠错后会再次复核，仍有疑问的内容会提示你检查。</li>
+<li>改善密集页面的文字与线条间距、表格对比度和 PPTX 导出效果，减少文字遮挡和压线。</li>
+<li>Mac 和手机显示统一的制作阶段和进度，区分待确认、已暂停和已完成。断线重连后继续查看任务，已暂停的项目可以续作。</li>
 </ul>
-<p>建议同步更新 iOS 随身端，以使用新版用量明细。</p>
+<p>建议将 iOS 随身端更新到 TestFlight 1.0（104）或更高版本，以便在手机上审阅整册设计稿。</p>
 <p>适用于搭载 Apple Silicon 的 Mac，需 macOS 14 或更高版本。</p>
 <p><strong>如果你仍在使用 1.x 版本，升级前请备份需要保留的旧 Codex 任务。</strong>内置 Codex 工作台已于 2.0.0 下架，首次启动会清理仅属于旧工作台的任务和历史记录。普通对话、原生编程和混合任务保留。</p>
 ]]></description>
-            <enclosure url="https://github.com/raychen1986-spec/GoEVO/releases/download/v2.10.0/GoEvo-v2.10.0.zip" length="162488398" type="application/octet-stream" sparkle:edSignature="QDKR3822UCEfSyAECa3cTL4YOnngrxEGefPLDXNkcREOxfygKVdgBIzMrP/InJ4fXRT3nq9v+ckbmbXgqNoBDw=="/>
+            <enclosure url="https://github.com/raychen1986-spec/GoEVO/releases/download/v2.11.0/GoEvo-v2.11.0.zip" length="162782988" type="application/octet-stream" sparkle:edSignature="2ATuuHpbVZQ8Y3AgIZUS7/enH5a6eFGjYFF4NJoFsoD5ZT1d/8RkJBUSPUsmw/WljVRxj3rNXExjrF1TExewAQ=="/>
         </item>
     </channel>
 </rss>
